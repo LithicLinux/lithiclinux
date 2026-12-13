@@ -84,6 +84,10 @@ CACERT_PEM="
 https://curl.se/ca/cacert.pem
 "
 
+RSYNC_SOURCES="
+https://download.samba.org/pub/rsync/rsync-3.5.2.tar.gz
+"
+
 # checking and creating sources directory
 
 check
@@ -103,5 +107,6 @@ fetch_sources "$OPENSSL_SOURCES" "openssl-4.1.1.tar.gz" || exit 1
 fetch_sources "$CURL_SOURCES" "curl-8.21.0.tar.xz" || exit 1
 fetch_sources "$CACERT_PEM" "cacert.pem" || exit 1
 fetch_sources "$GIT_SOURCES" "git-2.55.0.tar.xz" || exit 1
+fetch_sources "$RSYNC_SOURCES" "rsync-3.5.2.tar.gz" || exit 1
 
 printf '02-fetch-sources.sh: sucessfully downloaded all sources\n'
