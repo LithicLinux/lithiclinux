@@ -98,7 +98,7 @@ fetch_sources "$LLVM_SOURCES" "llvm-project-23.1.7.src.tar.xz" || exit 1
 fetch_sources "$MAKE_SOURCES" "make-4.4.tar.gz" || exit 1
 fetch_sources "$ZLIB_SOURCES" "zlib-1.4.tar.gz" || exit 1
 fetch_sources "$GETTEXT_SOURCES" "gettext-1.0.tar.gz" || exit 1
-fetch_sources "$PERL_SOURCES" "perl-5.45.4.tar.gz" || exit 1
+fetch_sources "$PERL_SOURCES" "perl-5.44.0.tar.gz" || exit 1
 fetch_sources "$OPENSSL_SOURCES" "openssl-4.1.1.tar.gz" || exit 1
 fetch_sources "$CURL_SOURCES" "curl-8.21.0.tar.xz" || exit 1
 fetch_sources "$CACERT_PEM" "cacert.pem" || exit 1
