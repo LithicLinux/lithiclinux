@@ -64,10 +64,6 @@ GETTEXT_SOURCES="
 https://ftp.gnu.org/gnu/gettext/gettext-1.0.tar.gz
 "
 
-GIT_SOURCES="
-https://www.kernel.org/pub/software/scm/git/git-2.55.0.tar.xz
-"
-
 PERL_SOURCES="
 https://www.cpan.org/src/5.0/perl-5.44.0.tar.gz
 "
@@ -82,6 +78,10 @@ https://curl.se/download/curl-8.21.0.tar.xz
 
 CACERT_PEM="
 https://curl.se/ca/cacert.pem
+"
+
+GIT_SOURCES="
+https://www.kernel.org/pub/software/scm/git/git-2.55.0.tar.xz
 "
 
 RSYNC_SOURCES="
